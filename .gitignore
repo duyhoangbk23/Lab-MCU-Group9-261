@@ -1,0 +1,9 @@
+# Proteus workspace & backup duplicates
+*.workspace
+*.pdsbak
+*.bak
+
+# STM32CubeIDE generated drivers & intermediate build outputs
+Drivers/
+Debug/*
+!Debug/LAB5.hex
